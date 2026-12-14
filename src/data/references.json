@@ -1,0 +1,394 @@
+{
+  "nuclear_pwr_bwr": {
+    "title": "Kashiwazaki-Kariwa Nuclear Power Plant 14-Aug-2019 (cropped).jpg",
+    "author": "皓月旗",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kashiwazaki-Kariwa_Nuclear_Power_Plant_14-Aug-2019_(cropped).jpg"
+  },
+  "coal_supercritical": {
+    "title": "Hokuriku Electric Power thermal power station from above, Tsuruga, June 2016.jpg",
+    "author": "NevinThompson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hokuriku_Electric_Power_thermal_power_station_from_above,_Tsuruga,_June_2016.jpg"
+  },
+  "lng_ccgt": {
+    "title": "FuttsuPowerStation1.jpg",
+    "author": "mrhayata",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FuttsuPowerStation1.jpg"
+  },
+  "ocgt_peaker": {
+    "title": "General Electric LM6000.jpg",
+    "author": "TDC at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Electric_LM6000.jpg"
+  },
+  "pumped_hydro": {
+    "title": "Okukiyotsu II power station B1.jpg",
+    "author": "Qurren",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Okukiyotsu_II_power_station_B1.jpg"
+  },
+  "offshore_wind": {
+    "title": "Middelgrunden wind farm 2009-07-01 edit filtered.jpg",
+    "author": "Photo by Kim Hansen . Postprocessing (crop, rotation, color adjustment, dust spot removal and noise reduction) by Richard Bartz and Kim Hansen .",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Middelgrunden_wind_farm_2009-07-01_edit_filtered.jpg"
+  },
+  "solar_pv_inverter": {
+    "title": "Asakura KK Photovoltaic Power Station.jpg",
+    "author": "photo: Qurren ( talk ) Taken with Canon IXY 430F (Digital IXUS 245 HS)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asakura_KK_Photovoltaic_Power_Station.jpg"
+  },
+  "grid_lfp_bess": {
+    "title": "1 MW 4 MWh Turner Energy Storage Project in Pullman, WA.jpg",
+    "author": "UniEnergy Technologies",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_MW_4_MWh_Turner_Energy_Storage_Project_in_Pullman,_WA.jpg"
+  },
+  "gsu_transformer": {
+    "title": "Transformer-Limestone-Generating-Station.JPG",
+    "author": "Jasonbook99",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Transformer-Limestone-Generating-Station.JPG"
+  },
+  "lattice_tower_500kv": {
+    "title": "JCP&L 500kV tower - South Brunswick, NJ.jpg",
+    "author": "Tonyglen14",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JCP%26L_500kV_tower_-_South_Brunswick,_NJ.jpg"
+  },
+  "shield_wire_opgw": {
+    "title": "Breakout-OPGW (4209009949).jpg",
+    "author": "OLC Fiber from Lakewood, CO, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Breakout-OPGW_(4209009949).jpg"
+  },
+  "bundled_spacer_damper": {
+    "title": "Power Line Bundle Spacer.jpg",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Power_Line_Bundle_Spacer.jpg"
+  },
+  "xlpe_tunnel_275kv": {
+    "title": "High Voltage cable tunnel, part of the Fryingpan-Arkansas Project. Photo by Bernie Marine, Reclamation. (9605480665).jpg",
+    "author": "Bureau of  Reclamation",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:High_Voltage_cable_tunnel,_part_of_the_Fryingpan-Arkansas_Project._Photo_by_Bernie_Marine,_Reclamation._(9605480665).jpg"
+  },
+  "series_capacitor_bank": {
+    "title": "Condensor bank 150kV - 75MVAR.jpg",
+    "author": "Philippe Mertens",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Condensor_bank_150kV_-_75MVAR.jpg"
+  },
+  "hvdc_valve_hall": {
+    "title": "Pole 2 Thyristor Valve.jpg",
+    "author": "Marshelec",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pole_2_Thyristor_Valve.jpg"
+  },
+  "hvdc_smoothing_reactor": {
+    "title": "Etzenricht Smoothing Reactors August2008.JPG",
+    "author": "Timberwind",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Etzenricht_Smoothing_Reactors_August2008.JPG"
+  },
+  "hvdc_submarine_cable": {
+    "title": "HVDC Submarine Cable Cross Section - from New Zealand Inter-island scheme.jpg",
+    "author": "Marshelec",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HVDC_Submarine_Cable_Cross_Section_-_from_New_Zealand_Inter-island_scheme.jpg"
+  },
+  "frequency_converter_50_60": {
+    "title": "Shin-Shinano Frequency Converter.jpg",
+    "author": "アラツク",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shin-Shinano_Frequency_Converter.jpg"
+  },
+  "ac_harmonic_filter_yard": {
+    "title": "Etzenricht AC Filter August2008.JPG",
+    "author": "Timberwind",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Etzenricht_AC_Filter_August2008.JPG"
+  },
+  "oltc_autotransformer": {
+    "title": "Sottostazione elettrica Camporosso.jpg",
+    "author": "Terna S.p.A.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sottostazione_elettrica_Camporosso.jpg"
+  },
+  "sf6_gis": {
+    "title": "110kV-SF6-Schaltanlage Umspannwerk Simmering.jpg",
+    "author": "Wdwd",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:110kV-SF6-Schaltanlage_Umspannwerk_Simmering.jpg"
+  },
+  "vacuum_circuit_breaker": {
+    "title": "FUJI HA12U VCB 600A.jpg",
+    "author": "shampoorobot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FUJI_HA12U_VCB_600A.jpg"
+  },
+  "busbar_disconnector": {
+    "title": "Pont-l'Abbé high-voltage substation 17 - Switches.jpg",
+    "author": "PtiBzh",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont-l%27Abb%C3%A9_high-voltage_substation_17_-_Switches.jpg"
+  },
+  "shunt_reactor_ferranti": {
+    "title": "Drosselspule im Umspannwerk Bisamberg.jpg",
+    "author": "Mario Sedlak ( talk )",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drosselspule_im_Umspannwerk_Bisamberg.jpg"
+  },
+  "shunt_capacitor_bank": {
+    "title": "Substation capacitor bank.jpg",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Substation_capacitor_bank.jpg"
+  },
+  "synchronous_condenser": {
+    "title": "Templestowe Synchronous Condenser 1.jpg",
+    "author": "Mriya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templestowe_Synchronous_Condenser_1.jpg"
+  },
+  "ct_pt_pmu": {
+    "title": "SF6 current transformer TGFM-110 Russia.jpg",
+    "author": "Vivan755",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SF6_current_transformer_TGFM-110_Russia.jpg"
+  },
+  "concrete_pole_crossarm": {
+    "title": "Concrete pole Slupsk.jpg",
+    "author": "HighVoltage 5576",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Concrete_pole_Slupsk.jpg"
+  },
+  "pole_transformer_50kva": {
+    "title": "Distribution transformer in Japan 01.jpg",
+    "author": "Bio06940",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Distribution_transformer_in_Japan_01.jpg"
+  },
+  "pad_transformer_300kva": {
+    "title": "Pad-mounted Transformer Photo 2024.jpg",
+    "author": "Simon-says-elkay",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pad-mounted_Transformer_Photo_2024.jpg"
+  },
+  "directional_auto_recloser": {
+    "title": "A recloser installed on a remote feeder.jpg",
+    "author": "TheEnergeticEngineer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_recloser_installed_on_a_remote_feeder.jpg"
+  },
+  "sectionalizer": {
+    "title": "Sectionalizing disconnect switch control, view southeast - Hoover Dam, Metropolitan Water District Switchyard, U.S. Highway 93, Boulder City, Clark County, NV HAER NV-27-C-9.tif",
+    "author": "Dobson-Brown, Deborah, creator",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sectionalizing_disconnect_switch_control,_view_southeast_-_Hoover_Dam,_Metropolitan_Water_District_Switchyard,_U.S._Highway_93,_Boulder_City,_Clark_County,_NV_HAER_NV-27-C-9.tif"
+  },
+  "pole_capacitor_can": {
+    "title": "Condenser bank on utility pole with fuses disconnected.jpg",
+    "author": "Stebanoid",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Condenser_bank_on_utility_pole_with_fuses_disconnected.jpg"
+  },
+  "smart_voltage_regulator": {
+    "title": "SVR for 6.6kV Power Line (Ibaraki,Japan) 01.jpg",
+    "author": "Σ64",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SVR_for_6.6kV_Power_Line_(Ibaraki,Japan)_01.jpg"
+  },
+  "dropout_expulsion_fuse": {
+    "title": "Fuse cutout.jpg",
+    "author": "Ccrrccrr",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuse_cutout.jpg"
+  },
+  "hrc_cartridge_fuse": {
+    "title": "NH 1 2 3.jpg",
+    "author": "Widar23",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NH_1_2_3.jpg"
+  },
+  "mov_surge_arrester": {
+    "title": "Pont-l'Abbé high-voltage substation 03- Arrival portal and surge protection.jpg",
+    "author": "PtiBzh",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont-l%27Abb%C3%A9_high-voltage_substation_03-_Arrival_portal_and_surge_protection.jpg"
+  },
+  "peterson_coil": {
+    "title": "Zwei Erdschlusslöschspulen RESPE (crop).jpg",
+    "author": "Original: Pedalito , Modifications (crop, brightness): wdwd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Zwei_Erdschlussl%C3%B6schspulen_RESPE_(crop).jpg"
+  },
+  "distance_differential_relay": {
+    "title": "Protective relay.jpg",
+    "author": "Zen 38",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Protective_relay.jpg"
+  },
+  "anti_islanding_relay": {
+    "title": "Microinverter.jpg",
+    "author": "steven huang",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Microinverter.jpg"
+  },
+  "pf_correction_capacitor": {
+    "title": "Condensatorenbatterij.jpg",
+    "author": "Beuhri at Dutch Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Condensatorenbatterij.jpg"
+  },
+  "harmonic_lc_trap_filter": {
+    "title": "Bus bars and inductive filters at substation near Denver International Airport, Colorado, 2006.jpg",
+    "author": "Greg Goebel from Loveland CO, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bus_bars_and_inductive_filters_at_substation_near_Denver_International_Airport,_Colorado,_2006.jpg"
+  },
+  "acsr_conductor": {
+    "title": "Sample cross-section of high tension power (pylon) line.jpg",
+    "author": "ClarkMills",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sample_cross-section_of_high_tension_power_(pylon)_line.jpg"
+  },
+  "accc_conductor": {
+    "title": "ACSR and ACCC.JPG",
+    "author": "Dave Bryant",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ACSR_and_ACCC.JPG"
+  },
+  "abc_bundled_cable": {
+    "title": "Aerial bundled cable Yaroslavl Oblast.jpg",
+    "author": "Виталий Барсов",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_bundled_cable_Yaroslavl_Oblast.jpg"
+  },
+  "porcelain_insulator": {
+    "title": "Porcelain insulator,polymer insulator,hardware fitting,power insulator.jpg",
+    "author": "Ueeinsulator",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porcelain_insulator,polymer_insulator,hardware_fitting,power_insulator.jpg"
+  },
+  "polymer_insulator": {
+    "title": "Composite sling insuator.jpg",
+    "author": "Hconbike",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Composite_sling_insuator.jpg"
+  },
+  "transformer_bushing": {
+    "title": "Leistungstransformator neu.jpg",
+    "author": "Dr. Maik Koch",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Leistungstransformator_neu.jpg"
+  },
+  "bidirectional_smart_meter": {
+    "title": "Aclara I-210+ single phase smart electricity meter.jpg",
+    "author": "277volts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aclara_I-210%2B_single_phase_smart_electricity_meter.jpg"
+  },
+  "main_service_breaker": {
+    "title": "630 Amps Molded Case Circuit Breaker.jpg",
+    "author": "Balurbala",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:630_Amps_Molded_Case_Circuit_Breaker.jpg"
+  },
+  "rccb_gfci_breaker": {
+    "title": "Residual current device 2pole.jpg",
+    "author": "Jimbob82 (at en.wikipedia.org)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Residual_current_device_2pole.jpg"
+  },
+  "afci_breaker": {
+    "title": "Arc Fault Circuit Interrupter.jpg",
+    "author": "ZStoler",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_Fault_Circuit_Interrupter.jpg"
+  },
+  "type_bcd_mcbs": {
+    "title": "MCB Hager C10.jpg",
+    "author": "Marco-279",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MCB_Hager_C10.jpg"
+  },
+  "copper_wiring_earth_rod": {
+    "title": "Installatiedraad.jpg",
+    "author": "Erik Wannee",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Installatiedraad.jpg"
+  },
+  "induction_cooktop_inverter": {
+    "title": "Induction Cooktop Rolling Boil Cropped.jpg",
+    "author": "Wtshymanski",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Induction_Cooktop_Rolling_Boil_Cropped.jpg"
+  },
+  "balcony_solar_v2g_wallbox": {
+    "title": "BMW i3 home charging L2 CRI 07 2021 9745.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_home_charging_L2_CRI_07_2021_9745.jpg"
+  }
+}
