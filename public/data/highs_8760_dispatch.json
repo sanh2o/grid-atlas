@@ -1,0 +1,481 @@
+{
+  "schema_version": "1.0",
+  "solver": "SciPy HiGHS LP (method='highs')",
+  "generated_at": "2026-12-21T21:29:52Z",
+  "total_elapsed_s": 7.65,
+  "note": "Illustrative East Japan 50 Hz stylized hourly dispatch optimized with exact cyclic storage & dual LMP shadow prices.",
+  "scenarios": [
+    {
+      "scenario_id": "baseline_2026",
+      "label": "Baseline 2026 (East Japan 50 Hz)",
+      "hours": 8760,
+      "variables": 113880,
+      "constraints": 26280,
+      "solve_s": 1.793,
+      "max_balance_residual_gw": 0.0,
+      "demand_twh": 261.694,
+      "generation_twh": {
+        "nuclear": 36.792,
+        "vre_used": 64.205,
+        "coal": 125.27,
+        "ccgt": 37.671,
+        "ocgt": 0.0,
+        "hvdc_import": 0.0
+      },
+      "curtailment_twh": 0.0,
+      "curtailment_hours": 0,
+      "zero_price_hours": 0,
+      "unserved_mwh": 0.0,
+      "avg_lmp_jpy_kwh": 13.82,
+      "p95_lmp_jpy_kwh": 14.8,
+      "max_lmp_jpy_kwh": 14.8,
+      "co2_intensity_g_kwh": 447.2,
+      "storage": {
+        "bess_cycles_per_yr": 322.4,
+        "bess_arbitrage_b_jpy": 7.07,
+        "phes_cycles_per_yr": 116.1,
+        "phes_arbitrage_b_jpy": 4.81
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "demand_twh": 21.91,
+          "vre_twh": 4.95,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.93
+        },
+        {
+          "month": 2,
+          "demand_twh": 19.57,
+          "vre_twh": 4.93,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.82
+        },
+        {
+          "month": 3,
+          "demand_twh": 21.61,
+          "vre_twh": 5.69,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.71
+        },
+        {
+          "month": 4,
+          "demand_twh": 21.0,
+          "vre_twh": 5.6,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.64
+        },
+        {
+          "month": 5,
+          "demand_twh": 22.03,
+          "vre_twh": 5.88,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.63
+        },
+        {
+          "month": 6,
+          "demand_twh": 21.54,
+          "vre_twh": 5.57,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.65
+        },
+        {
+          "month": 7,
+          "demand_twh": 22.57,
+          "vre_twh": 5.76,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.73
+        },
+        {
+          "month": 8,
+          "demand_twh": 22.84,
+          "vre_twh": 5.5,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.89
+        },
+        {
+          "month": 9,
+          "demand_twh": 22.0,
+          "vre_twh": 5.22,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.89
+        },
+        {
+          "month": 10,
+          "demand_twh": 22.77,
+          "vre_twh": 5.08,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.03
+        },
+        {
+          "month": 11,
+          "demand_twh": 21.78,
+          "vre_twh": 4.94,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.98
+        },
+        {
+          "month": 12,
+          "demand_twh": 22.08,
+          "vre_twh": 5.09,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.97
+        }
+      ]
+    },
+    {
+      "scenario_id": "high_vre_60pct",
+      "label": "High VRE Expansion (Solar 52 GW + Wind 18 GW + 10 GW BESS)",
+      "hours": 8760,
+      "variables": 113880,
+      "constraints": 26280,
+      "solve_s": 1.822,
+      "max_balance_residual_gw": 0.0,
+      "demand_twh": 277.396,
+      "generation_twh": {
+        "nuclear": 49.525,
+        "vre_used": 140.754,
+        "coal": 64.743,
+        "ccgt": 27.774,
+        "ocgt": 0.0,
+        "hvdc_import": 0.0
+      },
+      "curtailment_twh": 0.62,
+      "curtailment_hours": 194,
+      "zero_price_hours": 241,
+      "unserved_mwh": 0.0,
+      "avg_lmp_jpy_kwh": 12.52,
+      "p95_lmp_jpy_kwh": 14.8,
+      "max_lmp_jpy_kwh": 14.8,
+      "co2_intensity_g_kwh": 229.4,
+      "storage": {
+        "bess_cycles_per_yr": 340.9,
+        "bess_arbitrage_b_jpy": 86.77,
+        "phes_cycles_per_yr": 208.7,
+        "phes_arbitrage_b_jpy": 56.73
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "demand_twh": 23.23,
+          "vre_twh": 11.08,
+          "curtail_twh": 0.046,
+          "avg_lmp_jpy_kwh": 12.94
+        },
+        {
+          "month": 2,
+          "demand_twh": 20.74,
+          "vre_twh": 11.0,
+          "curtail_twh": 0.129,
+          "avg_lmp_jpy_kwh": 12.23
+        },
+        {
+          "month": 3,
+          "demand_twh": 22.9,
+          "vre_twh": 12.56,
+          "curtail_twh": 0.16,
+          "avg_lmp_jpy_kwh": 12.11
+        },
+        {
+          "month": 4,
+          "demand_twh": 22.26,
+          "vre_twh": 12.23,
+          "curtail_twh": 0.065,
+          "avg_lmp_jpy_kwh": 11.9
+        },
+        {
+          "month": 5,
+          "demand_twh": 23.35,
+          "vre_twh": 12.68,
+          "curtail_twh": 0.017,
+          "avg_lmp_jpy_kwh": 12.02
+        },
+        {
+          "month": 6,
+          "demand_twh": 22.83,
+          "vre_twh": 11.91,
+          "curtail_twh": 0.017,
+          "avg_lmp_jpy_kwh": 12.45
+        },
+        {
+          "month": 7,
+          "demand_twh": 23.93,
+          "vre_twh": 12.26,
+          "curtail_twh": 0.04,
+          "avg_lmp_jpy_kwh": 12.35
+        },
+        {
+          "month": 8,
+          "demand_twh": 24.21,
+          "vre_twh": 11.82,
+          "curtail_twh": 0.025,
+          "avg_lmp_jpy_kwh": 12.61
+        },
+        {
+          "month": 9,
+          "demand_twh": 23.32,
+          "vre_twh": 11.34,
+          "curtail_twh": 0.007,
+          "avg_lmp_jpy_kwh": 12.69
+        },
+        {
+          "month": 10,
+          "demand_twh": 24.14,
+          "vre_twh": 11.22,
+          "curtail_twh": 0.015,
+          "avg_lmp_jpy_kwh": 12.93
+        },
+        {
+          "month": 11,
+          "demand_twh": 23.09,
+          "vre_twh": 11.09,
+          "curtail_twh": 0.046,
+          "avg_lmp_jpy_kwh": 12.97
+        },
+        {
+          "month": 12,
+          "demand_twh": 23.4,
+          "vre_twh": 11.56,
+          "curtail_twh": 0.054,
+          "avg_lmp_jpy_kwh": 12.98
+        }
+      ]
+    },
+    {
+      "scenario_id": "winter_dunkelflaute_peak",
+      "label": "Cold-Snap Dunkelflaute (+12% Demand, -35% Wind)",
+      "hours": 8760,
+      "variables": 113880,
+      "constraints": 26280,
+      "solve_s": 1.667,
+      "max_balance_residual_gw": 0.0,
+      "demand_twh": 293.097,
+      "generation_twh": {
+        "nuclear": 36.792,
+        "vre_used": 58.242,
+        "coal": 126.893,
+        "ccgt": 72.042,
+        "ocgt": 0.0,
+        "hvdc_import": 0.0
+      },
+      "curtailment_twh": 0.0,
+      "curtailment_hours": 0,
+      "zero_price_hours": 0,
+      "unserved_mwh": 0.0,
+      "avg_lmp_jpy_kwh": 14.31,
+      "p95_lmp_jpy_kwh": 14.8,
+      "max_lmp_jpy_kwh": 14.8,
+      "co2_intensity_g_kwh": 448.4,
+      "storage": {
+        "bess_cycles_per_yr": 216.0,
+        "bess_arbitrage_b_jpy": 3.46,
+        "phes_cycles_per_yr": 37.1,
+        "phes_arbitrage_b_jpy": 0.8
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "demand_twh": 24.54,
+          "vre_twh": 4.38,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.35
+        },
+        {
+          "month": 2,
+          "demand_twh": 21.92,
+          "vre_twh": 4.35,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.23
+        },
+        {
+          "month": 3,
+          "demand_twh": 24.2,
+          "vre_twh": 5.08,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.18
+        },
+        {
+          "month": 4,
+          "demand_twh": 23.52,
+          "vre_twh": 5.09,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.17
+        },
+        {
+          "month": 5,
+          "demand_twh": 24.67,
+          "vre_twh": 5.44,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.18
+        },
+        {
+          "month": 6,
+          "demand_twh": 24.12,
+          "vre_twh": 5.21,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.28
+        },
+        {
+          "month": 7,
+          "demand_twh": 25.28,
+          "vre_twh": 5.4,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.29
+        },
+        {
+          "month": 8,
+          "demand_twh": 25.58,
+          "vre_twh": 5.12,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.38
+        },
+        {
+          "month": 9,
+          "demand_twh": 24.64,
+          "vre_twh": 4.8,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.35
+        },
+        {
+          "month": 10,
+          "demand_twh": 25.51,
+          "vre_twh": 4.58,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.42
+        },
+        {
+          "month": 11,
+          "demand_twh": 24.39,
+          "vre_twh": 4.37,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.42
+        },
+        {
+          "month": 12,
+          "demand_twh": 24.73,
+          "vre_twh": 4.42,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.4
+        }
+      ]
+    },
+    {
+      "scenario_id": "n1_hvdc_outage",
+      "label": "N-1 East-West HVDC Outage (FC Cap 0.6 GW)",
+      "hours": 8760,
+      "variables": 113880,
+      "constraints": 26280,
+      "solve_s": 2.325,
+      "max_balance_residual_gw": 0.0,
+      "demand_twh": 272.162,
+      "generation_twh": {
+        "nuclear": 36.792,
+        "vre_used": 64.205,
+        "coal": 126.034,
+        "ccgt": 46.956,
+        "ocgt": 0.0,
+        "hvdc_import": 0.0
+      },
+      "curtailment_twh": 0.0,
+      "curtailment_hours": 0,
+      "zero_price_hours": 0,
+      "unserved_mwh": 0.0,
+      "avg_lmp_jpy_kwh": 13.96,
+      "p95_lmp_jpy_kwh": 14.8,
+      "max_lmp_jpy_kwh": 14.8,
+      "co2_intensity_g_kwh": 445.3,
+      "storage": {
+        "bess_cycles_per_yr": 303.8,
+        "bess_arbitrage_b_jpy": 6.13,
+        "phes_cycles_per_yr": 90.7,
+        "phes_arbitrage_b_jpy": 3.34
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "demand_twh": 22.79,
+          "vre_twh": 4.95,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.05
+        },
+        {
+          "month": 2,
+          "demand_twh": 20.35,
+          "vre_twh": 4.93,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.93
+        },
+        {
+          "month": 3,
+          "demand_twh": 22.47,
+          "vre_twh": 5.69,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.84
+        },
+        {
+          "month": 4,
+          "demand_twh": 21.84,
+          "vre_twh": 5.6,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.8
+        },
+        {
+          "month": 5,
+          "demand_twh": 22.91,
+          "vre_twh": 5.88,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.79
+        },
+        {
+          "month": 6,
+          "demand_twh": 22.4,
+          "vre_twh": 5.57,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.84
+        },
+        {
+          "month": 7,
+          "demand_twh": 23.47,
+          "vre_twh": 5.76,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 13.88
+        },
+        {
+          "month": 8,
+          "demand_twh": 23.76,
+          "vre_twh": 5.5,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.04
+        },
+        {
+          "month": 9,
+          "demand_twh": 22.88,
+          "vre_twh": 5.22,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.0
+        },
+        {
+          "month": 10,
+          "demand_twh": 23.68,
+          "vre_twh": 5.08,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.14
+        },
+        {
+          "month": 11,
+          "demand_twh": 22.65,
+          "vre_twh": 4.94,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.09
+        },
+        {
+          "month": 12,
+          "demand_twh": 22.96,
+          "vre_twh": 5.09,
+          "curtail_twh": 0.0,
+          "avg_lmp_jpy_kwh": 14.07
+        }
+      ]
+    }
+  ]
+}
